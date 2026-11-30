@@ -1,0 +1,9 @@
+{
+  "name": "valencia-transporte-horarios",
+  "private": true,
+  "type": "module",
+  "description": "Prepara cada día los horarios de EMT y Metrovalencia para la app Valencia Transporte",
+  "dependencies": {
+    "fflate": "^0.8.2"
+  }
+}
